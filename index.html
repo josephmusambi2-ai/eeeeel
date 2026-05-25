@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Eternal Excellencies Women Ministry — A Joy of Many Generations. A faith-based women discipleship and empowerment movement based in Kenya." />
+  <title>Eternal Excellencies Women Ministry</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&family=Cormorant:ital,wght@1,300;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* ── PREMIUM OVERRIDES ──────────────────────────── */
+    :root {
+      --font-body: 'Jost', sans-serif;
+    }
+
+    /* ── HERO FULL BLEED ────────────────────────────── */
+    .hero {
+      min-height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+    }
+    .hero-full-image {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1531983412531-1f49a365ffed?w=1800&q=80&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center 30%;
+    }
+    .hero-full-image::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(8,15,36,0.15) 0%,
+        rgba(8,15,36,0.05) 30%,
+        rgba(8,15,36,0.55) 65%,
+        rgba(8,15,36,0.95) 100%
+      );
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: var(--space-lg) var(--space-md);
+      padding-bottom: 5rem;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    .hero-ministry-name {
+      font-size: clamp(3.5rem, 8vw, 8rem);
+      line-height: 0.92;
+      color: var(--ivory);
+      font-weight: 300;
+      letter-spacing: -0.03em;
+    }
+    .hero-ministry-name .accent-word {
+      color: var(--gold);
+      font-style: italic;
+      display: block;
+    }
+    .hero-tagline {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: rgba(250,246,238,0.65);
+      margin: 1.5rem 0 2.5rem;
+    }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      margin-top: 0;
+      flex-wrap: wrap;
+      opacity: 1;
+      animation: none;
+    }
+    .hero-scroll {
+      right: 3rem;
+      left: auto;
+      bottom: 3rem;
+      transform: none;
+    }
+    .hero-eyebrow { display: none; }
+    .hero-scripture-block { display: none; }
+    .hero-bg { display: none; }
+    .hero-shimmer { display: none; }
+
+    /* ── MARQUEE BANNER ─────────────────────────────── */
+    .marquee-banner {
+      background: var(--gold);
+      padding: 0.9rem 0;
+      overflow: hidden;
+    }
+    .marquee-track {
+      display: flex;
+      gap: 0;
+      animation: marqueeScroll 28s linear infinite;
+      width: max-content;
+    }
+    .marquee-text {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--navy-deep);
+      white-space: nowrap;
+      padding-right: 4rem;
+    }
+    @keyframes marqueeScroll {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ── INTRO STRIP ────────────────────────────────── */
+    .intro-strip {
+      background: var(--ivory);
+      padding: 5rem 0;
+      border-bottom: 1px solid rgba(201,168,76,0.15);
+    }
+    .intro-strip-inner {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .intro-overline {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 1.25rem;
+    }
+    .intro-heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 4vw, 3.8rem);
+      font-weight: 400;
+      line-height: 1.1;
+      color: var(--navy-deep);
+      margin-bottom: 1.5rem;
+    }
+    .intro-heading em {
+      color: var(--gold);
+      font-style: italic;
+    }
+    .intro-body {
+      font-size: 1rem;
+      line-height: 1.85;
+      color: #5a5a7a;
+      margin-bottom: 2rem;
+    }
+    .intro-stat-row {
+      display: flex;
+      gap: 2.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(201,168,76,0.2);
+    }
+    .intro-stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.8rem;
+      font-weight: 300;
+      color: var(--gold);
+      line-height: 1;
+      display: block;
+    }
+    .intro-stat-label {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #9a9ab0;
+      display: block;
+      margin-top: 0.35rem;
+    }
+    .intro-image-stack {
+      position: relative;
+      height: 560px;
+    }
+    .intro-img-main {
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 78%;
+      height: 90%;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .intro-img-accent {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 48%;
+      height: 55%;
+      object-fit: cover;
+      object-position: center;
+      border: 5px solid var(--ivory);
+    }
+    .intro-badge {
+      position: absolute;
+      bottom: 2rem;
+      right: 0;
+      background: var(--navy-deep);
+      color: var(--gold);
+      padding: 1.2rem 1.5rem;
+      text-align: center;
+      z-index: 2;
+    }
+    .intro-badge-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 300;
+      display: block;
+      line-height: 1;
+    }
+    .intro-badge-label {
+      font-size: 0.55rem;
+      font-weight: 600;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      opacity: 0.65;
+      display: block;
+      margin-top: 0.25rem;
+    }
+
+    /* ── PILLARS ────────────────────────────────────── */
+    .pillars-section {
+      background: var(--navy-deep);
+      padding: 7rem 0;
+    }
+    .pillars-section .section-header h2 {
+      color: var(--ivory);
+    }
+    .pillars-section .section-header p {
+      color: rgba(250,246,238,0.5);
+    }
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1px;
+      background: rgba(201,168,76,0.12);
+      border: 1px solid rgba(201,168,76,0.12);
+    }
+    .pillar-card {
+      background: var(--navy-deep);
+      border: none;
+      padding: 3rem 2.25rem;
+      transition: background 0.35s ease;
+    }
+    .pillar-card:hover {
+      background: rgba(201,168,76,0.06);
+      transform: none;
+      box-shadow: none;
+    }
+    .pillar-card::before { display: none; }
+    .pillar-number {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3rem;
+      font-weight: 300;
+      color: rgba(201,168,76,0.18);
+      line-height: 1;
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+    .pillar-icon { display: none; }
+    .pillar-title {
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      color: var(--ivory);
+      margin-bottom: 0.75rem;
+    }
+    .pillar-desc {
+      font-size: 0.85rem;
+      color: rgba(250,246,238,0.45);
+      line-height: 1.8;
+    }
+
+    /* ── MEETING BANNER ─────────────────────────────── */
+    .meeting-section {
+      background: var(--gold);
+      padding: 4.5rem 0;
+    }
+    .meeting-banner {
+      background: transparent;
+      border: none;
+      padding: 0;
+    }
+    .meeting-banner::before, .meeting-banner::after { display: none; }
+    .meeting-item-label {
+      color: rgba(8,15,36,0.5);
+    }
+    .meeting-item-value {
+      color: var(--navy-deep);
+      font-size: 1.5rem;
+    }
+    .meeting-divider {
+      background: rgba(8,15,36,0.2);
+    }
+    .meeting-section .section-header h2 {
+      color: var(--navy-deep);
+    }
+    .meeting-section .section-label {
+      color: rgba(8,15,36,0.5);
+    }
+    .meeting-section .btn-outline-gold {
+      border-color: var(--navy-deep);
+      color: var(--navy-deep);
+    }
+    .meeting-section .btn-outline-gold:hover {
+      background: var(--navy-deep);
+      color: var(--gold);
+    }
+
+    /* ── ABOUT STRIP ────────────────────────────────── */
+    .about-strip {
+      background: var(--cream);
+      padding: 7rem 0;
+    }
+    .about-strip-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .about-strip-image {
+      aspect-ratio: 4/5;
+      overflow: hidden;
+      background: none;
+      position: relative;
+    }
+    .about-strip-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+    .about-strip-image::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 40%;
+      background: linear-gradient(to top, rgba(8,15,36,0.35), transparent);
+      pointer-events: none;
+    }
+    .about-strip-image-label {
+      z-index: 2;
+    }
+    .about-strip-image-deco,
+    .about-strip-image-deco2 { display: none; }
+
+    /* ── FOUNDER ────────────────────────────────────── */
+    .founder-section {
+      background: var(--navy);
+      padding: 7rem 0;
+    }
+    .founder-section::before { display: none; }
+    .founder-inner {
+      display: grid;
+      grid-template-columns: 420px 1fr;
+      gap: 6rem;
+      align-items: center;
+    }
+    .founder-image {
+      aspect-ratio: 3/4;
+      background: none;
+      border: none;
+      overflow: hidden;
+    }
+    .founder-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+    .founder-image-frame {
+      position: absolute;
+      top: -20px; left: -20px;
+      right: 20px; bottom: 20px;
+      border: 1px solid rgba(201,168,76,0.25);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .founder-image-wrap {
+      position: relative;
+    }
+    .founder-image-wrap .founder-image {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── TESTIMONIALS ───────────────────────────────── */
+    .testimonials-section {
+      background: var(--navy-deep);
+      padding: 7rem 0;
+    }
+    .testimonials-section .section-header h2 {
+      color: var(--ivory);
+    }
+    .testimonials-section .section-header p {
+      color: rgba(250,246,238,0.5);
+    }
+    .testimonial-card {
+      background: rgba(255,255,255,0.03);
+      border-color: rgba(201,168,76,0.12);
+    }
+    .testimonial-text {
+      color: rgba(250,246,238,0.75);
+    }
+    .testimonial-name {
+      color: var(--ivory);
+    }
+    .testimonial-role {
+      color: rgba(250,246,238,0.4);
+    }
+
+    /* ── CTA SECTION ────────────────────────────────── */
+    .cta-section {
+      position: relative;
+      padding: 0;
+      overflow: hidden;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .cta-bg-image {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1600&q=80&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center 40%;
+    }
+    .cta-bg-image::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(8,15,36,0.82);
+    }
+    .cta-section::before, .cta-section::after { display: none; }
+    .cta-inner {
+      position: relative;
+      z-index: 2;
+      padding: 7rem var(--space-md);
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    /* ── FOOTER LOGO REFINEMENT ─────────────────────── */
+    .footer-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      color: var(--ivory);
+      margin-bottom: 0.15rem;
+    }
+    .footer-logo span {
+      color: var(--gold);
+    }
+
+    /* ── NAV LOGO REFINEMENT ────────────────────────── */
+    .nav-logo-main {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: var(--ivory);
+      text-transform: none;
+    }
+    .nav-logo-main span {
+      color: var(--gold);
+    }
+    .nav-logo-sub {
+      color: rgba(250,246,238,0.45);
+    }
+
+    /* ── STATS BAR ──────────────────────────────────── */
+    .stats-bar { display: none; }
+
+    /* ── RESPONSIVE ─────────────────────────────────── */
+    @media (max-width: 900px) {
+      .intro-strip-inner,
+      .about-strip-inner,
+      .founder-inner {
+        grid-template-columns: 1fr;
+      }
+      .intro-image-stack { height: 400px; }
+      .founder-inner { gap: var(--space-md); }
+      .founder-image-frame { display: none; }
+    }
+    @media (max-width: 768px) {
+      .hero-content { text-align: center; }
+      .hero-actions { justify-content: center; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar transparent" data-transparent="true" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="EEWM Home">
+        <span class="nav-logo-main">Eternal <span>Excellencies</span></span>
+        <span class="nav-logo-sub">Women Ministry · Kenya</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html"     class="nav-link active">Home</a></li>
+        <li><a href="about.html"     class="nav-link">About</a></li>
+        <li><a href="events.html"    class="nav-link">Events &amp; Media</a></li>
+        <li><a href="bookstore.html" class="nav-link">Bookstore</a></li>
+        <li><a href="contact.html"   class="nav-link">Contact</a></li>
+        <li><a href="join.html" class="btn btn-gold nav-cta">Join Us</a></li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html"     class="mobile-nav-link">Home</a>
+    <a href="about.html"     class="mobile-nav-link">About</a>
+    <a href="events.html"    class="mobile-nav-link">Events &amp; Media</a>
+    <a href="bookstore.html" class="mobile-nav-link">Bookstore</a>
+    <a href="join.html"      class="mobile-nav-link">Join Us</a>
+    <a href="contact.html"   class="mobile-nav-link">Contact</a>
+    <a href="join.html" class="btn btn-gold" style="margin-top:1.25rem; justify-content:center;">Join the Ministry</a>
+  </div>
+
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Hero">
+    <div class="hero-full-image" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <p class="hero-tagline">Kenya · Interdenominational · Est. 2019</p>
+
+      <h1 class="hero-ministry-name">
+        Eternal<br>
+        <span class="accent-word">Excellencies</span>
+        Women Ministry
+      </h1>
+
+      <div class="hero-actions">
+        <a href="join.html"  class="btn btn-gold">Join the Ministry</a>
+        <a href="about.html" class="btn btn-outline-ivory">Our Story</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+
+  <!-- MARQUEE BANNER -->
+  <div class="marquee-banner" aria-label="Ministry statement">
+    <div class="marquee-track" aria-hidden="true">
+      <span class="marquee-text">Welcoming All Women Across All Denominations &nbsp;✦&nbsp; No Denominational Agenda &nbsp;✦&nbsp; United in Purpose &nbsp;✦&nbsp; Grounded in the Word &nbsp;✦&nbsp; Kenya &amp; Beyond &nbsp;✦&nbsp; A Joy of Many Generations &nbsp;✦&nbsp; Isaiah 60:15 &nbsp;✦&nbsp; Every 2nd Saturday &nbsp;✦&nbsp;</span>
+      <span class="marquee-text" aria-hidden="true">Welcoming All Women Across All Denominations &nbsp;✦&nbsp; No Denominational Agenda &nbsp;✦&nbsp; United in Purpose &nbsp;✦&nbsp; Grounded in the Word &nbsp;✦&nbsp; Kenya &amp; Beyond &nbsp;✦&nbsp; A Joy of Many Generations &nbsp;✦&nbsp; Isaiah 60:15 &nbsp;✦&nbsp; Every 2nd Saturday &nbsp;✦&nbsp;</span>
+    </div>
+  </div>
+
+
+  <!-- INTRO STRIP -->
+  <section class="intro-strip" aria-labelledby="intro-heading">
+    <div class="container">
+      <div class="intro-strip-inner">
+
+        <div class="reveal-left">
+          <span class="intro-overline">Our Story</span>
+          <h2 class="intro-heading" id="intro-heading">
+            A Movement<br>Built on <em>Faith,</em><br>Purpose &amp; Sisterhood
+          </h2>
+          <p class="intro-body">
+            Eternal Excellencies Women Ministry is not an NGO, nor just a church group.
+            It is a faith-based movement that holds both the spiritual and the practical
+            in equal tension — because a woman transformed from within will transform
+            everything around her.
+          </p>
+          <p class="intro-body" style="margin-bottom: 2.5rem;">
+            Founded by Dr. Jane Mwikali Makau and rooted in Kingdom Envoys Ministries,
+            EEWM gathers women across denominations every second Saturday — to pray,
+            to learn, to grow, and to rise.
+          </p>
+          <a href="about.html" class="btn btn-navy">Read Our Full Story</a>
+
+          <div class="intro-stat-row">
+            <div>
+              <span class="intro-stat-num">2019</span>
+              <span class="intro-stat-label">Year Founded</span>
+            </div>
+            <div>
+              <span class="intro-stat-num">47+</span>
+              <span class="intro-stat-label">Counties Reached</span>
+            </div>
+            <div>
+              <span class="intro-stat-num">7</span>
+              <span class="intro-stat-label">Ministry Pillars</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="intro-image-stack reveal-right">
+          <img
+            class="intro-img-main"
+            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=900&q=80&auto=format&fit=crop&crop=top"
+            alt="Women in prayer and fellowship"
+            loading="lazy"
+          />
+          <img
+            class="intro-img-accent"
+            src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&q=80&auto=format&fit=crop"
+            alt="EEWM women in community"
+            loading="lazy"
+          />
+          <div class="intro-badge">
+            <span class="intro-badge-num">2nd</span>
+            <span class="intro-badge-label">Saturday Every Month</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SEVEN PILLARS -->
+  <section class="pillars-section" aria-labelledby="pillars-heading">
+    <div class="container">
+
+      <header class="section-header reveal">
+        <span class="section-label">What We Offer</span>
+        <h2 id="pillars-heading">Seven Pillars of<br><em style="font-style:italic; color:var(--gold);">Transformation</em></h2>
+        <div class="divider-line divider-line-center"></div>
+        <p>EEWM is not just a ministry — it is a movement. Every pillar is designed to shape women spiritually, intellectually, and economically.</p>
+      </header>
+
+      <div class="pillars-grid">
+
+        <article class="pillar-card reveal reveal-delay-1">
+          <span class="pillar-number">01</span>
+          <h3 class="pillar-title">Prayer</h3>
+          <p class="pillar-desc">A community grounded in deep, fervent intercession. We believe prayer is the foundation of every breakthrough and transformation.</p>
+        </article>
+
+        <article class="pillar-card reveal reveal-delay-2">
+          <span class="pillar-number">02</span>
+          <h3 class="pillar-title">The Word</h3>
+          <p class="pillar-desc">Deep Bible teaching and discipleship that anchors women in truth, equipping them to navigate life with divine wisdom.</p>
+        </article>
+
+        <article class="pillar-card reveal reveal-delay-3">
+          <span class="pillar-number">03</span>
+          <h3 class="pillar-title">Fellowship</h3>
+          <p class="pillar-desc">Sisterhood that transcends denominations. A safe, nurturing community where women are seen, known, and deeply valued.</p>
+        </article>
+
+        <article class="pillar-card reveal reveal-delay-4">
+          <span class="pillar-number">04</span>
+          <h3 class="pillar-title">Mentorship</h3>
+          <p class="pillar-desc">Guidance from seasoned women leaders who walk alongside you — sharing wisdom, experience, and the lessons of the journey.</p>
+        </article>
+
+        <article class="pillar-card reveal reveal-delay-5">
+          <span class="pillar-number">05</span>
+          <h3 class="pillar-title">Guest Speakers</h3>
+          <p class="pillar-desc">Experts on spiritual formation, life matters, and purpose — bringing fresh perspective and powerful impartation to every gathering.</p>
+        </article>
+
+        <article class="pillar-card reveal reveal-delay-6">
+          <span class="pillar-number">06</span>
+          <h3 class="pillar-title">Leadership Development</h3>
+          <p class="pillar-desc">Raising purpose-driven women leaders for every sphere of influence — family, church, business, and nation.</p>
+        </article>
+
+        <article class="pillar-card reveal reveal-delay-7">
+          <span class="pillar-number">07</span>
+          <h3 class="pillar-title">Economic Empowerment</h3>
+          <p class="pillar-desc">Equipping women with the tools, knowledge, and networks to thrive financially and build lasting generational wealth.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ABOUT STRIP -->
+  <section class="about-strip" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-strip-inner">
+
+        <div class="about-strip-image reveal-left">
+          <img
+            src="https://images.unsplash.com/photo-1604881991720-f91add269bed?w=800&q=80&auto=format&fit=crop&crop=top"
+            alt="Women in worship and fellowship at EEWM"
+            loading="lazy"
+          />
+          <span class="about-strip-image-label">EEWM Women in Fellowship</span>
+        </div>
+
+        <div class="about-strip-content reveal-right">
+          <span class="section-label">Both Spiritual &amp; Developmental</span>
+          <h2 id="about-heading" style="margin: 0.75rem 0 1rem;">
+            Rooted in Faith.<br>
+            <em style="font-style:italic; color:var(--gold);">Built to Flourish.</em>
+          </h2>
+          <div class="divider-line"></div>
+          <p>Eternal Excellencies Women Ministry is a faith-based movement that holds both the spiritual and the practical in equal tension — because a woman transformed from within will transform everything around her.</p>
+          <p>Founded by Dr. Jane Mwikali Makau and rooted in Kingdom Envoys Ministries, EEWM gathers women across denominations every second Saturday — to pray, to learn, to grow, and to rise.</p>
+
+          <div class="about-features">
+            <div class="about-feature-item">
+              <span class="about-feature-icon">✦</span>
+              <p class="about-feature-text">Interdenominational — all women, every background, one purpose</p>
+            </div>
+            <div class="about-feature-item">
+              <span class="about-feature-icon">✦</span>
+              <p class="about-feature-text">Meets every 2nd Saturday — a rhythm of consistent community</p>
+            </div>
+            <div class="about-feature-item">
+              <span class="about-feature-icon">✦</span>
+              <p class="about-feature-text">Spiritual depth + real-world empowerment — not one without the other</p>
+            </div>
+          </div>
+
+          <a href="about.html" class="btn btn-navy" style="margin-top:0.5rem;">Read Our Full Story</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- MEETING BANNER -->
+  <section class="meeting-section" aria-labelledby="meeting-heading">
+    <div class="container">
+      <header class="section-header reveal" style="margin-bottom: var(--space-md);">
+        <span class="section-label">Come As You Are</span>
+        <h2 id="meeting-heading">You Are Welcome Here</h2>
+      </header>
+
+      <div class="meeting-banner reveal">
+        <div class="meeting-items">
+          <div class="meeting-item">
+            <span class="meeting-item-label">When</span>
+            <span class="meeting-item-value">Every 2nd Saturday</span>
+          </div>
+          <div class="meeting-divider" aria-hidden="true"></div>
+          <div class="meeting-item">
+            <span class="meeting-item-label">Time</span>
+            <span class="meeting-item-value">1:00 PM — 5:00 PM</span>
+          </div>
+          <div class="meeting-divider" aria-hidden="true"></div>
+          <div class="meeting-item">
+            <span class="meeting-item-label">Location</span>
+            <span class="meeting-item-value">Kingdom Envoys Ministries</span>
+          </div>
+          <div class="meeting-divider" aria-hidden="true"></div>
+          <div class="meeting-item">
+            <span class="meeting-item-label">Who</span>
+            <span class="meeting-item-value">All Women Welcome</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top: var(--space-md);">
+        <a href="contact.html" class="btn btn-outline-gold reveal">Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOUNDER SPOTLIGHT -->
+  <section class="founder-section" aria-labelledby="founder-heading">
+    <div class="container">
+      <div class="founder-inner">
+
+        <div class="founder-image-wrap reveal-left">
+          <div class="founder-image">
+            <img
+              src="https://images.unsplash.com/photo-1531983412531-1f49a365ffed?w=700&q=80&auto=format&fit=crop&crop=top"
+              alt="Dr. Jane Mwikali Makau, Founder of EEWM"
+              loading="lazy"
+            />
+          </div>
+          <div class="founder-image-frame" aria-hidden="true"></div>
+        </div>
+
+        <div class="founder-content reveal-right">
+          <span class="section-label">Ministry Founder</span>
+          <h2 id="founder-heading" style="color:var(--ivory); margin: 0.5rem 0 0.25rem;">Dr. Jane<br>Mwikali Makau</h2>
+          <span class="founder-title">President, Eternal Excellencies Women Ministry</span>
+
+          <p>Dr. Jane Mwikali Makau is a Reverend, ordained minister, public speaker, and author whose life's work sits at the intersection of faith, leadership, and the holistic empowerment of women.</p>
+          <p>As founder and president of EEWM, Dr. Jane carries a vision that refuses to separate the spiritual from the practical — because she believes a woman who knows her God will know her purpose, and a woman who knows her purpose will change her world.</p>
+
+          <div class="founder-credentials">
+            <div class="founder-cred-item"><span class="founder-cred-dot" aria-hidden="true"></span>Reverend &amp; Ordained Minister</div>
+            <div class="founder-cred-item"><span class="founder-cred-dot" aria-hidden="true"></span>Chair, Kenya Betting Control and Licensing Board</div>
+            <div class="founder-cred-item"><span class="founder-cred-dot" aria-hidden="true"></span>Author &amp; Public Speaker</div>
+            <div class="founder-cred-item"><span class="founder-cred-dot" aria-hidden="true"></span>Women Empowerment Advocate</div>
+          </div>
+
+          <blockquote style="font-family:'Cormorant',serif; font-style:italic; font-size:1.1rem; color:var(--gold-light); border-left:2px solid var(--gold); padding-left:1.25rem; margin: var(--space-md) 0; line-height:1.7;">
+            "You were not forsaken — you were being prepared. Your time of majestic flourishing has come."
+          </blockquote>
+
+          <a href="about.html" class="btn btn-outline-gold">Meet the Full Team</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section" aria-labelledby="testimonials-heading">
+    <div class="container">
+
+      <header class="section-header reveal">
+        <span class="section-label">Transformed Lives</span>
+        <h2 id="testimonials-heading">What Our <em style="font-style:italic; color:var(--gold);">Sisters</em> Say</h2>
+        <div class="divider-line divider-line-center"></div>
+        <p>Real women. Real encounters. Real transformation.</p>
+      </header>
+
+      <div class="grid-3">
+
+        <article class="testimonial-card reveal reveal-delay-1">
+          <p class="testimonial-text">"I walked into EEWM broken and unsure of my identity. The Word, the sisterhood, and the mentorship I received here rebuilt me from the inside out. I now know who I am in Christ — and in life."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">G</div>
+            <div>
+              <span class="testimonial-name">Grace M.</span>
+              <span class="testimonial-role">Member — Nairobi</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal reveal-delay-2">
+          <p class="testimonial-text">"Dr. Jane's teaching on economic empowerment completely shifted my mindset. I went from living pay cheque to pay cheque to starting my own business within six months of joining EEWM."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">P</div>
+            <div>
+              <span class="testimonial-name">Priscilla K.</span>
+              <span class="testimonial-role">Member — Mombasa</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal reveal-delay-3">
+          <p class="testimonial-text">"As a pastor's wife across denomination lines, I was hesitant. But EEWM welcomed me with zero agenda. I found sisters, not church politics. This is exactly what women of God need."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">E</div>
+            <div>
+              <span class="testimonial-name">Esther W.</span>
+              <span class="testimonial-role">Member — Nakuru</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- CALL TO ACTION -->
+  <section class="cta-section" aria-labelledby="cta-heading">
+    <div class="cta-bg-image" aria-hidden="true"></div>
+    <div class="cta-inner">
+      <span class="section-label reveal" style="display:block; margin-bottom:1rem;">Your Next Step</span>
+      <h2 class="reveal" id="cta-heading" style="color:var(--ivory);">
+        You Were Made for<br>
+        <em style="font-style:italic; color:var(--gold);">More Than This</em>
+      </h2>
+      <p class="reveal" style="color:rgba(250,246,238,0.65); margin-bottom: var(--space-lg);">
+        Whether you are searching for community, hungry for the Word, or ready to step into your God-given purpose — EEWM is where you belong. Every second Saturday, we gather. Come as you are.
+      </p>
+      <div class="cta-buttons reveal">
+        <a href="join.html"   class="btn btn-gold">Join the Ministry</a>
+        <a href="events.html" class="btn btn-outline-ivory">See Upcoming Events</a>
+      </div>
+      <div class="cta-scripture reveal" style="margin-top:3rem; padding-top:2rem; border-top:1px solid rgba(201,168,76,0.2);">
+        <p class="display-quote" style="font-size:1rem; color:rgba(201,168,76,0.75);">
+          "I will make you majestic forever, a joy of many generations."
+        </p>
+        <span style="display:block; margin-top:0.5rem; color:rgba(201,168,76,0.4); font-size:0.7rem; letter-spacing:0.3em; text-transform:uppercase; font-family:'Jost',sans-serif;">Isaiah 60:15</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-logo-section">
+          <div class="footer-logo">Eternal <span>Excellencies</span></div>
+          <div class="footer-logo-sub">Women Ministry</div>
+          <p class="footer-tagline">"A Joy of Many Generations" — A faith-based women discipleship and empowerment movement, rooted in Kenya, reaching the nations.</p>
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" class="social-link" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" class="social-link" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" class="social-link" aria-label="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="var(--navy-deep)"/></svg></a>
+            <a href="#" class="social-link" aria-label="WhatsApp"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+          </div>
+        </div>
+
+        <nav aria-label="Footer navigation">
+          <h3 class="footer-col-title">Navigate</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html"     class="footer-link">Home</a></li>
+            <li><a href="about.html"     class="footer-link">About EEWM</a></li>
+            <li><a href="events.html"    class="footer-link">Events &amp; Media</a></li>
+            <li><a href="bookstore.html" class="footer-link">Bookstore</a></li>
+            <li><a href="join.html"      class="footer-link">Join Us</a></li>
+            <li><a href="contact.html"   class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3 class="footer-col-title">Ministry</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="about.html#vision"     class="footer-link">Vision &amp; Mission</a></li>
+            <li><a href="about.html#leadership" class="footer-link">Leadership Team</a></li>
+            <li><a href="about.html#pillars"    class="footer-link">Our Pillars</a></li>
+            <li><a href="events.html#sermons"   class="footer-link">Sermons</a></li>
+            <li><a href="events.html#gallery"   class="footer-link">Gallery</a></li>
+            <li><a href="join.html#whatsapp"    class="footer-link">WhatsApp Community</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Connect</h3>
+          <div class="footer-contact-item"><span aria-hidden="true">📍</span><span>Kingdom Envoys Ministries, Kenya</span></div>
+          <div class="footer-contact-item"><span aria-hidden="true">🗓</span><span>Every 2nd Saturday<br>1:00 PM — 5:00 PM</span></div>
+          <div class="footer-contact-item"><span aria-hidden="true">✉️</span><span>info@eewm.org</span></div>
+          <div style="margin-top:1.25rem;">
+            <a href="join.html" class="btn btn-gold" style="font-size:0.65rem; padding:0.7rem 1.5rem;">Join the Ministry</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-bottom-text">© 2025 Eternal Excellencies Women Ministry. All rights reserved.</p>
+        <p class="footer-bottom-text" style="font-style:italic; font-family:'Cormorant',serif;">"A Joy of Many Generations" — Isaiah 60:15</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
